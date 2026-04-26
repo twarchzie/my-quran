@@ -1,0 +1,51 @@
+:root {
+    --bg-cream: #fdfaf1;
+    --bg-coksu: #e7d8c9;
+    --text-coklat: #5d4037;
+    --accent-gold: #b08968;
+}
+
+/* Font Arab Khusus */
+.arabic-text {
+    font-family: 'Amiri Quran', serif;
+    font-size: 32px;
+    direction: rtl;
+    line-height: 2.2;
+    color: var(--text-coklat);
+    text-align: right;
+}
+
+/* Sidebar Styling */
+.sidebar-custom {
+    background-color: var(--bg-coksu) !important;
+    border-right: 2px solid var(--accent-gold);
+    min-height: 100vh;
+}
+
+.nav-link-custom {
+    color: var(--text-coklat) !important;
+    font-weight: 500;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: 0.3s;
+}
+
+.nav-link-custom:hover {
+    background-color: var(--accent-gold) !important;
+    color: white !important;
+}
+
+/* Scrollbar biar cantik */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-cream);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--accent-gold);
+    border-radius: 10px;
+}
